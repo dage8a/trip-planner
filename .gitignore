@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+/backend/data/
+*_backup_*/
+*.before*
+*.bak
+.tmp/

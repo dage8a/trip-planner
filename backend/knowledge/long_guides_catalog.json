@@ -1,0 +1,342 @@
+[
+  {
+    "id": "beijing-culture",
+    "city": "北京",
+    "title": "北京历史文化四日游",
+    "characters": 4644,
+    "han_characters": 4059,
+    "sha256": "87b6cbdca92d0c7f9c38e6dc1f0f274b511f4bfdc02dfcc4b1623be42ae86a70",
+    "reference_urls": [
+      "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html"
+    ]
+  },
+  {
+    "id": "beijing-parents",
+    "city": "北京",
+    "title": "北京陪父母少步行攻略",
+    "characters": 4644,
+    "han_characters": 4063,
+    "sha256": "6926c2b03e296cc666c27c27862887f7b470484e19af2ba52695a8c9c896de2c",
+    "reference_urls": [
+      "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html"
+    ]
+  },
+  {
+    "id": "beijing-rain",
+    "city": "北京",
+    "title": "北京雨天室内备选攻略",
+    "characters": 4625,
+    "han_characters": 4044,
+    "sha256": "e1e52de112e5b5eb59c2d74668617d85e7c3674a5b2b852f104a19cf35fe9ba0",
+    "reference_urls": [
+      "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html"
+    ]
+  },
+  {
+    "id": "beijing-transit",
+    "city": "北京",
+    "title": "北京公共交通与少折返攻略",
+    "characters": 4656,
+    "han_characters": 4068,
+    "sha256": "9285b7d6b19383a8c2bb09c1efab0c01a8902050e6658d93e24719eae29348cc",
+    "reference_urls": [
+      "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html"
+    ]
+  },
+  {
+    "id": "beijing-budget",
+    "city": "北京",
+    "title": "北京四日预算与预约管理攻略",
+    "characters": 4676,
+    "han_characters": 4079,
+    "sha256": "48dcfec5473b1fbb1d69ff7050679fb41b3d54260d543e728c665f3de0732937",
+    "reference_urls": [
+      "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html"
+    ]
+  },
+  {
+    "id": "shanghai-culture",
+    "city": "上海",
+    "title": "上海历史文化四日游",
+    "characters": 4672,
+    "han_characters": 4027,
+    "sha256": "676f691e5fe24898a713eeaaa510c84605bb5f8c3fe011a19128d714ce9f37de",
+    "reference_urls": [
+      "https://www.shanghai.gov.cn/citywalk/20260625/9dfb6f86b9664e018607b5cc9ec9a53c.html",
+      "https://www.shanghai.gov.cn/hpfy/index.html"
+    ]
+  },
+  {
+    "id": "shanghai-parents",
+    "city": "上海",
+    "title": "上海陪父母少步行攻略",
+    "characters": 4672,
+    "han_characters": 4031,
+    "sha256": "d2198ea9e527c91628e0e7310bf0bd8cd4d3d6b5eb0c081948435e127595ef62",
+    "reference_urls": [
+      "https://www.shanghai.gov.cn/citywalk/20260625/9dfb6f86b9664e018607b5cc9ec9a53c.html",
+      "https://www.shanghai.gov.cn/hpfy/index.html"
+    ]
+  },
+  {
+    "id": "shanghai-rain",
+    "city": "上海",
+    "title": "上海雨天室内备选攻略",
+    "characters": 4653,
+    "han_characters": 4012,
+    "sha256": "e55cbfa057490df4e9f08b02c802e4a70924c0c885797f27d04d74d0696f96e9",
+    "reference_urls": [
+      "https://www.shanghai.gov.cn/citywalk/20260625/9dfb6f86b9664e018607b5cc9ec9a53c.html",
+      "https://www.shanghai.gov.cn/hpfy/index.html"
+    ]
+  },
+  {
+    "id": "shanghai-transit",
+    "city": "上海",
+    "title": "上海公共交通与少折返攻略",
+    "characters": 4684,
+    "han_characters": 4036,
+    "sha256": "ab0cf113442410a096bfee59f395ddacbe57385f970c0761c5213a5cd29de7e7",
+    "reference_urls": [
+      "https://www.shanghai.gov.cn/citywalk/20260625/9dfb6f86b9664e018607b5cc9ec9a53c.html",
+      "https://www.shanghai.gov.cn/hpfy/index.html"
+    ]
+  },
+  {
+    "id": "shanghai-budget",
+    "city": "上海",
+    "title": "上海四日预算与预约管理攻略",
+    "characters": 4704,
+    "han_characters": 4047,
+    "sha256": "24a6aa3c4555bbc7ae00a8a14dfb6ca2d821f0d885dddb433003922299b8eb21",
+    "reference_urls": [
+      "https://www.shanghai.gov.cn/citywalk/20260625/9dfb6f86b9664e018607b5cc9ec9a53c.html",
+      "https://www.shanghai.gov.cn/hpfy/index.html"
+    ]
+  },
+  {
+    "id": "hangzhou-culture",
+    "city": "杭州",
+    "title": "杭州历史文化四日游",
+    "characters": 4629,
+    "han_characters": 4081,
+    "sha256": "09e931b76356e3be1e96018607fdb4eef9b6612514b5f37b580d417bc79c7b92",
+    "reference_urls": [
+      "https://www.westlakemuseum.com/"
+    ]
+  },
+  {
+    "id": "hangzhou-parents",
+    "city": "杭州",
+    "title": "杭州陪父母少步行攻略",
+    "characters": 4629,
+    "han_characters": 4085,
+    "sha256": "992fbf9455dcdcf72b7ca2df1baa71e61b75f794fd0723e04c8b9eeb9cfb4192",
+    "reference_urls": [
+      "https://www.westlakemuseum.com/"
+    ]
+  },
+  {
+    "id": "hangzhou-rain",
+    "city": "杭州",
+    "title": "杭州雨天室内备选攻略",
+    "characters": 4610,
+    "han_characters": 4066,
+    "sha256": "97f6c1d7af2d69b3a52fc04b7ae2aa0063b18485dfe956d30b2054926bba0e6e",
+    "reference_urls": [
+      "https://www.westlakemuseum.com/"
+    ]
+  },
+  {
+    "id": "hangzhou-transit",
+    "city": "杭州",
+    "title": "杭州公共交通与少折返攻略",
+    "characters": 4641,
+    "han_characters": 4090,
+    "sha256": "edafd9e7e5624b0dbe25bfd27adc3f4f8365e523ccbcd921eba7faa36e638cec",
+    "reference_urls": [
+      "https://www.westlakemuseum.com/"
+    ]
+  },
+  {
+    "id": "hangzhou-budget",
+    "city": "杭州",
+    "title": "杭州四日预算与预约管理攻略",
+    "characters": 4661,
+    "han_characters": 4101,
+    "sha256": "b026fe60bac0023e62ef571bef365f41b4eedbcff8c8abda67f5a6f6cc1ef724",
+    "reference_urls": [
+      "https://www.westlakemuseum.com/"
+    ]
+  },
+  {
+    "id": "xian-culture",
+    "city": "西安",
+    "title": "西安历史文化四日游",
+    "characters": 4686,
+    "han_characters": 4036,
+    "sha256": "334da05eeb88ad86db3c33733ee700d006579a6bba64000fb5ee5daa43313142",
+    "reference_urls": [
+      "https://www.xa.gov.cn/ztzl/ztzl/lzledc/ywdc/1824366329290301442.html",
+      "https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html"
+    ]
+  },
+  {
+    "id": "xian-parents",
+    "city": "西安",
+    "title": "西安陪父母少步行攻略",
+    "characters": 4686,
+    "han_characters": 4040,
+    "sha256": "69c600bc81416f68927ee47391977d195cb867b1c8d903f005aa12edc771a65d",
+    "reference_urls": [
+      "https://www.xa.gov.cn/ztzl/ztzl/lzledc/ywdc/1824366329290301442.html",
+      "https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html"
+    ]
+  },
+  {
+    "id": "xian-rain",
+    "city": "西安",
+    "title": "西安雨天室内备选攻略",
+    "characters": 4667,
+    "han_characters": 4021,
+    "sha256": "8f1cf2f1fb085b4d6ac959ef36b9bd8698fc610b8ab8a45b6d8bf365ce36f36a",
+    "reference_urls": [
+      "https://www.xa.gov.cn/ztzl/ztzl/lzledc/ywdc/1824366329290301442.html",
+      "https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html"
+    ]
+  },
+  {
+    "id": "xian-transit",
+    "city": "西安",
+    "title": "西安公共交通与少折返攻略",
+    "characters": 4698,
+    "han_characters": 4045,
+    "sha256": "d45afad3d7c4c8a4ac3cf7aef099e10727b89035c5cbb569b533c2f0572d00b1",
+    "reference_urls": [
+      "https://www.xa.gov.cn/ztzl/ztzl/lzledc/ywdc/1824366329290301442.html",
+      "https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html"
+    ]
+  },
+  {
+    "id": "xian-budget",
+    "city": "西安",
+    "title": "西安四日预算与预约管理攻略",
+    "characters": 4718,
+    "han_characters": 4056,
+    "sha256": "e58fb89b92867a58ba6c93fbe8ef2a4e982f8e49756713d920aa26b19ba08e02",
+    "reference_urls": [
+      "https://www.xa.gov.cn/ztzl/ztzl/lzledc/ywdc/1824366329290301442.html",
+      "https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html"
+    ]
+  },
+  {
+    "id": "guangzhou-culture",
+    "city": "广州",
+    "title": "广州历史文化四日游",
+    "characters": 4598,
+    "han_characters": 4015,
+    "sha256": "4fb4d9462bfd5ee60c38ac9bde1a65281650830f596a4c980ad1f565d3c62e60",
+    "reference_urls": [
+      "https://wglj.gz.gov.cn/ztmb/gzhyn/lyxl/content/post_8829858.html"
+    ]
+  },
+  {
+    "id": "guangzhou-parents",
+    "city": "广州",
+    "title": "广州陪父母少步行攻略",
+    "characters": 4598,
+    "han_characters": 4019,
+    "sha256": "2084ad6b3aa27975a5c37485187667dcf1fe546ae1625870f87ce363403f7d5b",
+    "reference_urls": [
+      "https://wglj.gz.gov.cn/ztmb/gzhyn/lyxl/content/post_8829858.html"
+    ]
+  },
+  {
+    "id": "guangzhou-rain",
+    "city": "广州",
+    "title": "广州雨天室内备选攻略",
+    "characters": 4579,
+    "han_characters": 4000,
+    "sha256": "cc92c79795c2cba054dc21b33228437839fbc7653c7d8a368f705763ed56c5e5",
+    "reference_urls": [
+      "https://wglj.gz.gov.cn/ztmb/gzhyn/lyxl/content/post_8829858.html"
+    ]
+  },
+  {
+    "id": "guangzhou-transit",
+    "city": "广州",
+    "title": "广州公共交通与少折返攻略",
+    "characters": 4610,
+    "han_characters": 4024,
+    "sha256": "57faa0cef6c568b4981cb8d6c8c499831e75d1cc225fefcccdc3466197297648",
+    "reference_urls": [
+      "https://wglj.gz.gov.cn/ztmb/gzhyn/lyxl/content/post_8829858.html"
+    ]
+  },
+  {
+    "id": "guangzhou-budget",
+    "city": "广州",
+    "title": "广州四日预算与预约管理攻略",
+    "characters": 4630,
+    "han_characters": 4035,
+    "sha256": "3b7117dfe2002c74817fcb66e7848a176cd083e83cb56c19f59bee81a2654c62",
+    "reference_urls": [
+      "https://wglj.gz.gov.cn/ztmb/gzhyn/lyxl/content/post_8829858.html"
+    ]
+  },
+  {
+    "id": "chaozhou-culture",
+    "city": "潮州",
+    "title": "潮州历史文化四日游",
+    "characters": 4596,
+    "han_characters": 4013,
+    "sha256": "7bb9002adc77e8048df131987139c53af0fe0b5872946ca6fcf61f9fdb0a935a",
+    "reference_urls": [
+      "https://www.gdfao.gov.cn/zwgk/zdly/czs/content/post_1333422.html"
+    ]
+  },
+  {
+    "id": "chaozhou-parents",
+    "city": "潮州",
+    "title": "潮州陪父母少步行攻略",
+    "characters": 4596,
+    "han_characters": 4017,
+    "sha256": "164ffaebf140caf025b3acfb9fdac5963018c13f0cc4b690981b71bde0b3d810",
+    "reference_urls": [
+      "https://www.gdfao.gov.cn/zwgk/zdly/czs/content/post_1333422.html"
+    ]
+  },
+  {
+    "id": "chaozhou-rain",
+    "city": "潮州",
+    "title": "潮州雨天室内备选攻略",
+    "characters": 4577,
+    "han_characters": 3998,
+    "sha256": "4eebe5022086376d21c1c435bad4de761bb44ca7ccb5a6339fa88973cb0f64a0",
+    "reference_urls": [
+      "https://www.gdfao.gov.cn/zwgk/zdly/czs/content/post_1333422.html"
+    ]
+  },
+  {
+    "id": "chaozhou-transit",
+    "city": "潮州",
+    "title": "潮州公共交通与少折返攻略",
+    "characters": 4608,
+    "han_characters": 4022,
+    "sha256": "46ae0b7585480df03bbad24c7f355e0566de60ada9827d96dfff3c7d2831e10f",
+    "reference_urls": [
+      "https://www.gdfao.gov.cn/zwgk/zdly/czs/content/post_1333422.html"
+    ]
+  },
+  {
+    "id": "chaozhou-budget",
+    "city": "潮州",
+    "title": "潮州四日预算与预约管理攻略",
+    "characters": 4628,
+    "han_characters": 4033,
+    "sha256": "a86ca259dcc0256d27bbc94a6fb80906e43856001331d3ec05f857928e0edf2c",
+    "reference_urls": [
+      "https://www.gdfao.gov.cn/zwgk/zdly/czs/content/post_1333422.html"
+    ]
+  }
+]

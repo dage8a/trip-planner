@@ -1,15 +1,15 @@
-# HelloAgents智能旅行助手 🌍✈️
+# 旅行规划助手 🌍✈️
 
-> 本项目基于 Datawhale [Hello-Agents](https://github.com/datawhalechina/hello-agents) 第十三章「智能旅行助手」改造。上游项目的声明见 [LICENSE.txt](https://github.com/datawhalechina/hello-agents/blob/main/LICENSE.txt)。
+> 本项目为旅行规划助手。
 >
 > 本仓库版本补充了结构化专家结果、行程验证、RAG 引用、SSE 进度和回归测试。克隆后分别复制后端和前端的 `.env.example` 为 `.env` 并填写自己的配置。使用 RAG 前，在 backend 安装 requirements-rag.txt 并运行 `python build_rag.py build --knowledge knowledge/travel_notes_expanded.jsonl`。上面的前端安全密钥模板用于本地开发，公网部署使用服务端代理。
 
 
-基于HelloAgents框架构建的智能旅行规划助手,集成高德地图MCP服务,提供个性化的旅行计划生成。
+集成高德地图MCP服务,提供个性化的旅行计划生成。
 
 ## ✨ 功能特点
 
-- 🤖 **AI驱动的旅行规划**: 基于HelloAgents框架的SimpleAgent,智能生成详细的多日旅程
+- 🤖 **AI驱动的旅行规划**: 由Supervisor监督的多agent协作项目,智能生成详细的多日旅程
 - 🗺️ **高德地图集成**: 通过MCP协议接入高德地图服务,支持景点搜索、路线规划、天气查询
 - 🧠 **智能工具调用**: Agent自动调用高德地图MCP工具,获取实时POI、路线和天气信息
 - 🎨 **现代化前端**: Vue3 + TypeScript + Vite,响应式设计,流畅的用户体验
@@ -18,7 +18,7 @@
 ## 🏗️ 技术栈
 
 ### 后端
-- **框架**: HelloAgents (基于SimpleAgent)
+- **框架**: Supervisor监督的多agent协作
 - **API**: FastAPI
 - **MCP工具**: amap-mcp-server (高德地图)
 - **LLM**: 支持多种LLM提供商(OpenAI, DeepSeek等)
@@ -33,7 +33,7 @@
 ## 📁 项目结构
 
 ```
-helloagents-trip-planner/
+trip-planner/
 ├── backend/                    # 后端服务
 │   ├── app/
 │   │   ├── agents/            # Agent实现
@@ -138,7 +138,7 @@ npm run dev
 2. 点击"生成旅行计划"按钮
 
 3. 系统将:
-   - 调用HelloAgents Agent生成初步计划
+   - 调用Agent生成初步计划
    - Agent自动调用高德地图MCP工具搜索景点
    - Agent获取天气信息和路线规划
    - 整合所有信息生成完整行程
@@ -152,7 +152,7 @@ npm run dev
 
 ## 🔧 核心实现
 
-### HelloAgents Agent集成
+### Agent集成
 
 ```python
 from hello_agents import SimpleAgent, HelloAgentsLLM
